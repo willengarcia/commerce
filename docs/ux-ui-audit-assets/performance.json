@@ -1,0 +1,2127 @@
+[
+  {
+    "url": "/",
+    "run": 1,
+    "lcp": 1364,
+    "lcpElement": "IMG Anel Lumère – Zircônia Redonda 10mm em Prata 925",
+    "shifts": [
+      {
+        "t": 2441.7000000476837,
+        "v": 0.002494818060506163
+      }
+    ],
+    "events": [
+      {
+        "d": 232,
+        "id": 2693
+      },
+      {
+        "d": 232,
+        "id": 2693
+      },
+      {
+        "d": 232,
+        "id": 2693
+      }
+    ],
+    "longtasks": [
+      186,
+      54,
+      59,
+      127,
+      128,
+      74,
+      206,
+      50
+    ],
+    "nav": [
+      {
+        "ttfb": 184.29999995231628,
+        "load": 2738.5
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/media/Geist_Variable-s.p.70416cc0.woff2",
+        "size": 57100,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=640&q=75",
+        "size": 14080,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=640&q=75",
+        "size": 21391,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/4351194fb8e0c3f2.js",
+        "size": 5459,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/ae0156032e7dabff.js",
+        "size": 23145,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/79c178e258ed3a54.js",
+        "size": 25554,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/0c34305425185ab2.js",
+        "size": 68770,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/turbopack-80578103f2069e9a.js",
+        "size": 4603,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/49309ca896ec5533.js",
+        "size": 582,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/318ccf29653767b4.js",
+        "size": 7149,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/22abefaddad32a88.js",
+        "size": 1090,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/8a358cbacb2f12e7.js",
+        "size": 3213,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/95d61181c4e58d86.js",
+        "size": 10209,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3fe8dd793657493b.js",
+        "size": 17179,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/bac3a5da421e3fea.js",
+        "size": 38469,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/brand/platun-symbol.svg",
+        "size": 763,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795038953%2Fecommerce%2Fproducts%2Fylbotdrlylarubzjefur.png&w=640&q=75",
+        "size": 25741,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795038953%2Fecommerce%2Fproducts%2Fylbotdrlylarubzjefur.png&w=256&q=75",
+        "size": 6354,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039054%2Fecommerce%2Fproducts%2Fyneolref7xm09vckwojb.png&w=256&q=75",
+        "size": 5883,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/3?_rsc=1r34m",
+        "size": 455,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/2?_rsc=1r34m",
+        "size": 456,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/1?_rsc=1r34m",
+        "size": 456,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1r34m",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/8c2ec0bd0ea90b78/script.js",
+        "size": 2380,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/2?_rsc=1ronw",
+        "size": 9033,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1yx4c",
+        "size": 1052,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/3?_rsc=xecv0",
+        "size": 8134,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/1?_rsc=9iqi9",
+        "size": 9119,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3f0a1f600fbbf462.js",
+        "size": 7252,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/login?_rsc=1r34m",
+        "size": 448,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?_rsc=1r34m",
+        "size": 452,
+        "type": "fetch"
+      }
+    ],
+    "cdp": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 789642.316337
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 10
+        },
+        {
+          "name": "Frames",
+          "value": 9
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 1143
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 671
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1017
+        },
+        {
+          "name": "Resources",
+          "value": 78
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 16
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 6
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 0
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 10
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 4
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 99
+        },
+        {
+          "name": "LayoutCount",
+          "value": 11
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 40
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.17021
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.393617
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.48307
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 0.817101
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0.020251
+        },
+        {
+          "name": "TaskDuration",
+          "value": 3.961612
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 2.077363
+        },
+        {
+          "name": "ThreadTime",
+          "value": 0.799277
+        },
+        {
+          "name": "ProcessTime",
+          "value": 9.81506
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 9151916
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 14295040
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 789637.788764
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 789637.90711
+        },
+        {
+          "name": "NavigationStart",
+          "value": 789635.310049
+        }
+      ]
+    }
+  },
+  {
+    "url": "/",
+    "run": 2,
+    "lcp": 1496,
+    "lcpElement": "IMG Anel Lumère – Zircônia Redonda 10mm em Prata 925",
+    "shifts": [],
+    "events": [
+      {
+        "d": 208,
+        "id": 8857
+      },
+      {
+        "d": 208,
+        "id": 8857
+      },
+      {
+        "d": 208,
+        "id": 8857
+      }
+    ],
+    "longtasks": [
+      61,
+      150,
+      153,
+      64,
+      53,
+      183
+    ],
+    "nav": [
+      {
+        "ttfb": 182.10000002384186,
+        "load": 2868.399999976158
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/media/Geist_Variable-s.p.70416cc0.woff2",
+        "size": 57100,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=640&q=75",
+        "size": 14080,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=640&q=75",
+        "size": 21391,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/4351194fb8e0c3f2.js",
+        "size": 5459,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/ae0156032e7dabff.js",
+        "size": 23145,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/79c178e258ed3a54.js",
+        "size": 25554,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/0c34305425185ab2.js",
+        "size": 68770,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/turbopack-80578103f2069e9a.js",
+        "size": 4603,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/49309ca896ec5533.js",
+        "size": 582,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/318ccf29653767b4.js",
+        "size": 7149,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/22abefaddad32a88.js",
+        "size": 1090,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/8a358cbacb2f12e7.js",
+        "size": 3213,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/95d61181c4e58d86.js",
+        "size": 10209,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3fe8dd793657493b.js",
+        "size": 17179,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/bac3a5da421e3fea.js",
+        "size": 38469,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/brand/platun-symbol.svg",
+        "size": 763,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795038953%2Fecommerce%2Fproducts%2Fylbotdrlylarubzjefur.png&w=640&q=75",
+        "size": 25741,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=256&q=75",
+        "size": 4612,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=256&q=75",
+        "size": 5027,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795038953%2Fecommerce%2Fproducts%2Fylbotdrlylarubzjefur.png&w=256&q=75",
+        "size": 6354,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039054%2Fecommerce%2Fproducts%2Fyneolref7xm09vckwojb.png&w=256&q=75",
+        "size": 5883,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/3?_rsc=1r34m",
+        "size": 455,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/2?_rsc=1r34m",
+        "size": 456,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/1?_rsc=1r34m",
+        "size": 456,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1r34m",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/8c2ec0bd0ea90b78/script.js",
+        "size": 2380,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/3?_rsc=4ld0g",
+        "size": 8210,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/2?_rsc=lgjon",
+        "size": 9152,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/1?_rsc=9iqi9",
+        "size": 9031,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1yx4c",
+        "size": 1051,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3f0a1f600fbbf462.js",
+        "size": 7252,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/login?_rsc=1r34m",
+        "size": 448,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?_rsc=1r34m",
+        "size": 452,
+        "type": "fetch"
+      }
+    ],
+    "cdp": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 789651.785386
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 10
+        },
+        {
+          "name": "Frames",
+          "value": 9
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 1143
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 671
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1017
+        },
+        {
+          "name": "Resources",
+          "value": 80
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 16
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 6
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 0
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 10
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 4
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 95
+        },
+        {
+          "name": "LayoutCount",
+          "value": 8
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 32
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.085762
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.130625
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.265837
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 0.695592
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0.00877
+        },
+        {
+          "name": "TaskDuration",
+          "value": 2.433322
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 1.246736
+        },
+        {
+          "name": "ThreadTime",
+          "value": 0.507586
+        },
+        {
+          "name": "ProcessTime",
+          "value": 8.946856
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 9169828
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 14557184
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 789645.927402
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 789645.921849
+        },
+        {
+          "name": "NavigationStart",
+          "value": 789644.897131
+        }
+      ]
+    }
+  },
+  {
+    "url": "/",
+    "run": 3,
+    "lcp": 820,
+    "lcpElement": "IMG Anel Lumère – Zircônia Redonda 10mm em Prata 925",
+    "shifts": [],
+    "events": [
+      {
+        "d": 224,
+        "id": 912
+      },
+      {
+        "d": 224,
+        "id": 912
+      },
+      {
+        "d": 224,
+        "id": 912
+      }
+    ],
+    "longtasks": [
+      99,
+      119,
+      78,
+      146,
+      56,
+      54,
+      208
+    ],
+    "nav": [
+      {
+        "ttfb": 169.10000002384186,
+        "load": 2481.399999976158
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/media/Geist_Variable-s.p.70416cc0.woff2",
+        "size": 57100,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=640&q=75",
+        "size": 14080,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=640&q=75",
+        "size": 21391,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/4351194fb8e0c3f2.js",
+        "size": 5459,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/ae0156032e7dabff.js",
+        "size": 23145,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/79c178e258ed3a54.js",
+        "size": 25554,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/0c34305425185ab2.js",
+        "size": 68770,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/turbopack-80578103f2069e9a.js",
+        "size": 4603,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/49309ca896ec5533.js",
+        "size": 582,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/318ccf29653767b4.js",
+        "size": 7149,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/22abefaddad32a88.js",
+        "size": 1090,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/8a358cbacb2f12e7.js",
+        "size": 3213,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/95d61181c4e58d86.js",
+        "size": 10209,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3fe8dd793657493b.js",
+        "size": 17179,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/bac3a5da421e3fea.js",
+        "size": 38469,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/brand/platun-symbol.svg",
+        "size": 763,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795038953%2Fecommerce%2Fproducts%2Fylbotdrlylarubzjefur.png&w=640&q=75",
+        "size": 25741,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=256&q=75",
+        "size": 4612,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=256&q=75",
+        "size": 5027,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795038953%2Fecommerce%2Fproducts%2Fylbotdrlylarubzjefur.png&w=256&q=75",
+        "size": 6354,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039054%2Fecommerce%2Fproducts%2Fyneolref7xm09vckwojb.png&w=256&q=75",
+        "size": 5883,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/3?_rsc=1r34m",
+        "size": 455,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/2?_rsc=1r34m",
+        "size": 456,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/1?_rsc=1r34m",
+        "size": 456,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1r34m",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/8c2ec0bd0ea90b78/script.js",
+        "size": 2380,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/2?_rsc=1ronw",
+        "size": 9061,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1yx4c",
+        "size": 1051,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/3?_rsc=xecv0",
+        "size": 8146,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/product/1?_rsc=9iqi9",
+        "size": 9045,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3f0a1f600fbbf462.js",
+        "size": 7252,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/login?_rsc=1r34m",
+        "size": 448,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?_rsc=1r34m",
+        "size": 452,
+        "type": "fetch"
+      }
+    ],
+    "cdp": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 789660.886178
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 10
+        },
+        {
+          "name": "Frames",
+          "value": 9
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 1143
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 671
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1019
+        },
+        {
+          "name": "Resources",
+          "value": 80
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 16
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 6
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 0
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 10
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 4
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 97
+        },
+        {
+          "name": "LayoutCount",
+          "value": 8
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 33
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.089833
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.146972
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.281588
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 0.789734
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0.007925
+        },
+        {
+          "name": "TaskDuration",
+          "value": 2.595735
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 1.279683
+        },
+        {
+          "name": "ThreadTime",
+          "value": 0.545606
+        },
+        {
+          "name": "ProcessTime",
+          "value": 8.898358
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 9181644
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 14032896
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 789655.047721
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 789654.845359
+        },
+        {
+          "name": "NavigationStart",
+          "value": 789654.310942
+        }
+      ]
+    }
+  },
+  {
+    "url": "/product/1",
+    "run": 1,
+    "lcp": 1424,
+    "lcpElement": "IMG 1001453661.png",
+    "shifts": [],
+    "events": [
+      {
+        "d": 152,
+        "id": 8889
+      },
+      {
+        "d": 152,
+        "id": 8889
+      },
+      {
+        "d": 152,
+        "id": 8889
+      }
+    ],
+    "longtasks": [
+      77,
+      123,
+      498,
+      103,
+      56,
+      289,
+      79,
+      105
+    ],
+    "nav": [
+      {
+        "ttfb": 177.39999997615814,
+        "load": 2414.399999976158
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/media/Geist_Variable-s.p.70416cc0.woff2",
+        "size": 57100,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=640&q=75",
+        "size": 14080,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/4351194fb8e0c3f2.js",
+        "size": 5459,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/ae0156032e7dabff.js",
+        "size": 23145,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/79c178e258ed3a54.js",
+        "size": 25554,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/0c34305425185ab2.js",
+        "size": 68770,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/turbopack-80578103f2069e9a.js",
+        "size": 4603,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/49309ca896ec5533.js",
+        "size": 582,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/318ccf29653767b4.js",
+        "size": 7149,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/22abefaddad32a88.js",
+        "size": 1090,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/8a358cbacb2f12e7.js",
+        "size": 3213,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/95d61181c4e58d86.js",
+        "size": 10209,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3fe8dd793657493b.js",
+        "size": 17179,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/bac3a5da421e3fea.js",
+        "size": 38469,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3f0a1f600fbbf462.js",
+        "size": 7252,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/brand/platun-symbol.svg",
+        "size": 763,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=384&q=75",
+        "size": 9067,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795050532%2Fecommerce%2Fproducts%2Fuow1rbjckyoer8itwbet.png&w=384&q=75",
+        "size": 7824,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795050549%2Fecommerce%2Fproducts%2Fpk3yz4s3dynpbo0j3xnn.png&w=384&q=75",
+        "size": 8468,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1796090658%2Fecommerce%2Fproducts%2Flo69ckolhqxqs1glxrhj.png&w=384&q=75",
+        "size": 5650,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search/category/1?_rsc=12sa4",
+        "size": 470,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=12sa4",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=ryqin",
+        "size": 4011,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=be6b1",
+        "size": 1050,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search/category/1?_rsc=3vbac",
+        "size": 449,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=1tsi0",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/8c2ec0bd0ea90b78/script.js",
+        "size": 2380,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/efe129d3bf721687.js",
+        "size": 1462,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/792c684378b83485.js",
+        "size": 1281,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1neh7",
+        "size": 4908,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=be6b1",
+        "size": 1147,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      }
+    ],
+    "cdp": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 789670.088858
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 10
+        },
+        {
+          "name": "Frames",
+          "value": 9
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 1031
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 879
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1290
+        },
+        {
+          "name": "Resources",
+          "value": 95
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 20
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 6
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 0
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 10
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 4
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 76
+        },
+        {
+          "name": "LayoutCount",
+          "value": 6
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 35
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.376694
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.178595
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.235034
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 1.029012
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0.022067
+        },
+        {
+          "name": "TaskDuration",
+          "value": 3.102168
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 1.260766
+        },
+        {
+          "name": "ThreadTime",
+          "value": 0.632463
+        },
+        {
+          "name": "ProcessTime",
+          "value": 8.834264
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 9272028
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 14557184
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 789664.734993
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 789664.147783
+        },
+        {
+          "name": "NavigationStart",
+          "value": 789663.417558
+        }
+      ]
+    }
+  },
+  {
+    "url": "/product/1",
+    "run": 2,
+    "lcp": 2284,
+    "lcpElement": "IMG 1001453661.png",
+    "shifts": [],
+    "events": [
+      {
+        "d": 136,
+        "id": 5741
+      },
+      {
+        "d": 136,
+        "id": 5741
+      },
+      {
+        "d": 136,
+        "id": 5741
+      }
+    ],
+    "longtasks": [
+      56,
+      749,
+      158,
+      120,
+      211,
+      87,
+      109
+    ],
+    "nav": [
+      {
+        "ttfb": 209,
+        "load": 3072.600000023842
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/media/Geist_Variable-s.p.70416cc0.woff2",
+        "size": 57100,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=640&q=75",
+        "size": 14080,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/4351194fb8e0c3f2.js",
+        "size": 5459,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/ae0156032e7dabff.js",
+        "size": 23145,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/79c178e258ed3a54.js",
+        "size": 25554,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/0c34305425185ab2.js",
+        "size": 68770,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/turbopack-80578103f2069e9a.js",
+        "size": 4603,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/49309ca896ec5533.js",
+        "size": 582,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/318ccf29653767b4.js",
+        "size": 7149,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/22abefaddad32a88.js",
+        "size": 1090,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/8a358cbacb2f12e7.js",
+        "size": 3213,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/95d61181c4e58d86.js",
+        "size": 10209,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3fe8dd793657493b.js",
+        "size": 17179,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/bac3a5da421e3fea.js",
+        "size": 38469,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3f0a1f600fbbf462.js",
+        "size": 7252,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/brand/platun-symbol.svg",
+        "size": 763,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=384&q=75",
+        "size": 9067,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795050549%2Fecommerce%2Fproducts%2Fpk3yz4s3dynpbo0j3xnn.png&w=384&q=75",
+        "size": 8468,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795050532%2Fecommerce%2Fproducts%2Fuow1rbjckyoer8itwbet.png&w=384&q=75",
+        "size": 7824,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1796090658%2Fecommerce%2Fproducts%2Flo69ckolhqxqs1glxrhj.png&w=384&q=75",
+        "size": 5650,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search/category/1?_rsc=12sa4",
+        "size": 470,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=12sa4",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=ryqin",
+        "size": 4013,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search/category/1?_rsc=3vbac",
+        "size": 449,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=be6b1",
+        "size": 1051,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=1tsi0",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/efe129d3bf721687.js",
+        "size": 1462,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/792c684378b83485.js",
+        "size": 1281,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1neh7",
+        "size": 4893,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=be6b1",
+        "size": 1143,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/8c2ec0bd0ea90b78/script.js",
+        "size": 2380,
+        "type": "script"
+      }
+    ],
+    "cdp": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 789681.215545
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 10
+        },
+        {
+          "name": "Frames",
+          "value": 9
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 1030
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 878
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1290
+        },
+        {
+          "name": "Resources",
+          "value": 95
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 20
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 6
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 0
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 10
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 4
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 84
+        },
+        {
+          "name": "LayoutCount",
+          "value": 6
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 39
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.660446
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.305191
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.362215
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 1.041489
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0.058436
+        },
+        {
+          "name": "TaskDuration",
+          "value": 4.501193
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 2.073416
+        },
+        {
+          "name": "ThreadTime",
+          "value": 0.835004
+        },
+        {
+          "name": "ProcessTime",
+          "value": 10.583185
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 9254396
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 14557184
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 789676.635848
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 789676.278691
+        },
+        {
+          "name": "NavigationStart",
+          "value": 789673.74337
+        }
+      ]
+    }
+  },
+  {
+    "url": "/product/1",
+    "run": 3,
+    "lcp": 2624,
+    "lcpElement": "IMG 1001453661.png",
+    "shifts": [
+      {
+        "t": 1922.8999999761581,
+        "v": 0.002494818060506163
+      }
+    ],
+    "events": [
+      {
+        "d": 168,
+        "id": 7869
+      },
+      {
+        "d": 168,
+        "id": 7869
+      },
+      {
+        "d": 168,
+        "id": 7869
+      }
+    ],
+    "longtasks": [
+      74,
+      255,
+      223,
+      82,
+      123,
+      69,
+      51,
+      63,
+      505,
+      115
+    ],
+    "nav": [
+      {
+        "ttfb": 225.39999997615814,
+        "load": 2775.399999976158
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/media/Geist_Variable-s.p.70416cc0.woff2",
+        "size": 57100,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039038%2Fecommerce%2Fproducts%2Fdbdlsql6kqmafiijtjae.png&w=640&q=75",
+        "size": 14080,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/4351194fb8e0c3f2.js",
+        "size": 5459,
+        "type": "link"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/ae0156032e7dabff.js",
+        "size": 23145,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/79c178e258ed3a54.js",
+        "size": 25554,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/0c34305425185ab2.js",
+        "size": 68770,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/turbopack-80578103f2069e9a.js",
+        "size": 4603,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/49309ca896ec5533.js",
+        "size": 582,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/318ccf29653767b4.js",
+        "size": 7149,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/22abefaddad32a88.js",
+        "size": 1090,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/8a358cbacb2f12e7.js",
+        "size": 3213,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/95d61181c4e58d86.js",
+        "size": 10209,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3fe8dd793657493b.js",
+        "size": 17179,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/bac3a5da421e3fea.js",
+        "size": 38469,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/3f0a1f600fbbf462.js",
+        "size": 7252,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/brand/platun-symbol.svg",
+        "size": 763,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795039017%2Fecommerce%2Fproducts%2Fnj6him1x348gnwnbfdhx.png&w=384&q=75",
+        "size": 9067,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795050549%2Fecommerce%2Fproducts%2Fpk3yz4s3dynpbo0j3xnn.png&w=384&q=75",
+        "size": 8468,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1795050532%2Fecommerce%2Fproducts%2Fuow1rbjckyoer8itwbet.png&w=384&q=75",
+        "size": 7824,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdmqfiovod%2Fimage%2Fupload%2Fv1796090658%2Fecommerce%2Fproducts%2Flo69ckolhqxqs1glxrhj.png&w=384&q=75",
+        "size": 5650,
+        "type": "img"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search/category/1?_rsc=12sa4",
+        "size": 470,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=12sa4",
+        "size": 440,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?categoryId=1&_rsc=ryqin",
+        "size": 4013,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=1tsi0",
+        "size": 439,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=be6b1",
+        "size": 1053,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search/category/1?_rsc=3vbac",
+        "size": 449,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/efe129d3bf721687.js",
+        "size": 1462,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/_next/static/chunks/792c684378b83485.js",
+        "size": 1281,
+        "type": "script"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/?_rsc=1neh7",
+        "size": 4907,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?_rsc=12sa4",
+        "size": 452,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/search?brandId=1&_rsc=be6b1",
+        "size": 1141,
+        "type": "fetch"
+      },
+      {
+        "name": "https://platun.techskill.dev.br/8c2ec0bd0ea90b78/script.js",
+        "size": 2380,
+        "type": "script"
+      }
+    ],
+    "cdp": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 789689.90417
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 10
+        },
+        {
+          "name": "Frames",
+          "value": 9
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 1038
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 879
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1290
+        },
+        {
+          "name": "Resources",
+          "value": 95
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 20
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 6
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 0
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 10
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 4
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 76
+        },
+        {
+          "name": "LayoutCount",
+          "value": 8
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 43
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.778712
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.323645
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.471898
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 1.68584
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0.036105
+        },
+        {
+          "name": "TaskDuration",
+          "value": 5.302306
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 2.006106
+        },
+        {
+          "name": "ThreadTime",
+          "value": 0.928501
+        },
+        {
+          "name": "ProcessTime",
+          "value": 8.819153
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 9241092
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 14557184
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 0
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 789686.546413
+        },
+        {
+          "name": "NavigationStart",
+          "value": 789683.777894
+        }
+      ]
+    }
+  }
+]

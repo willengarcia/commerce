@@ -1,0 +1,167 @@
+[
+  {
+    "test": "autoplay",
+    "motion": "no-preference",
+    "positions": [
+      0,
+      310,
+      619
+    ],
+    "pauseControls": 0,
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "test": "autoplay",
+    "motion": "reduce",
+    "positions": [
+      0,
+      0,
+      0
+    ],
+    "pauseControls": 0,
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  {
+    "test": "nojs",
+    "text": "PLATUN\n\nCompra segura, atendimento próximo e uma experiência simples do pedido ao pagamento.\n\nPagamento seguro\n\nPagamento integrado ao Mercado Pago, com processamento seguro via PIX e cartão de crédito.\n\nINTEGRAÇÃO: MERCADO PAGO\n\nPIX\nCartão de crédito\nEntre em contato\n+55 91 99818-5808\nWhatsApp: +55 91 99818-5808\nplatun.sac@gmail.com\nRua Décima Segunda, 41 - Ananindeua/PA\nSegunda a sexta, das 8h às 18h\n© 2026 Platun. Todos os direitos reservados.\nPreferências de privacidade\nPolítica de Privacidade",
+    "firstProductOpacity": "0"
+  },
+  {
+    "test": "local-axe",
+    "url": "/cart",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#737373",
+                  "bgColor": "#f8f8f8",
+                  "contrastRatio": 4.46,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<div class=\"fixed bottom-0 right-0 top-0 flex h-full w-full flex-col border-l border-neutral-200 bg-white/90 p-6 text-black backdrop-blur-xl md:w-[390px] dark:border-neutral-700 dark:bg-black/90 dark:text-white\" id=\"headlessui-dialog-panel-_r_2_\" data-headlessui-state=\"open\" data-open=\"\">",
+                    "target": [
+                      "#headlessui-dialog-panel-_r_2_"
+                    ]
+                  },
+                  {
+                    "html": "<div class=\"fixed inset-0 bg-black/30\" aria-hidden=\"true\"></div>",
+                    "target": [
+                      ".inset-0"
+                    ]
+                  },
+                  {
+                    "html": "<div class=\"rounded-lg border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-black\">",
+                    "target": [
+                      ".shadow-sm"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 4.46 (foreground color: #737373, background color: #f8f8f8, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"text-sm text-neutral-500\">Quantidade: 1</p>",
+            "target": [
+              ".text-neutral-500:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #737373, background color: #f8f8f8, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "incomplete": [
+      "aria-hidden-focus",
+      "color-contrast"
+    ]
+  },
+  {
+    "test": "local-axe",
+    "url": "/checkout",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "test": "local-axe",
+    "url": "/account",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "test": "local-axe",
+    "url": "/account/reviews",
+    "violations": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag412",
+          "EN-301-549",
+          "EN-9.4.1.2"
+        ],
+        "description": "Ensure ARIA attributes are not prohibited for an element's role",
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr?application=axeAPI",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "aria-prohibited-attr",
+                "data": {
+                  "role": null,
+                  "nodeName": "p",
+                  "messageKey": "noRoleSingular",
+                  "prohibited": [
+                    "aria-label"
+                  ]
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "aria-label attribute cannot be used on a p with no valid role attribute."
+              }
+            ],
+            "impact": "serious",
+            "html": "<p aria-label=\"4 de 5 estrelas\" class=\"text-blue-600\"><span aria-hidden=\"true\">★★★★<!-- -->☆</span></p>",
+            "target": [
+              "p[aria-label=\"4 de 5 estrelas\"]"
+            ],
+            "failureSummary": "Fix all of the following:\n  aria-label attribute cannot be used on a p with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "incomplete": [
+      "color-contrast"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+User-Agent: *
+
+Host: https://platun.techskill.dev.br
+Sitemap: https://platun.techskill.dev.br/sitemap.xml
