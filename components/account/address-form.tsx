@@ -20,7 +20,7 @@ export function AddressForm({
 }) {
   const [state, formAction] = useActionState(action, {});
   const inputClass =
-    "mt-1 w-full rounded-md border border-neutral-300 bg-white px-3 py-2 dark:border-neutral-700 dark:bg-black";
+    "mt-1 w-full rounded-md border border-red-200 bg-white px-3 py-2 dark:border-red-950 dark:bg-black";
 
   return (
     <form action={formAction} className="space-y-4">
@@ -34,14 +34,24 @@ export function AddressForm({
       ) : null}
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block text-sm font-medium">
-          Identificação
+          Nome Endereço
           <input
             name="nomeEndereco"
             defaultValue={address?.nomeEndereco}
             required
             className={inputClass}
-            placeholder="Casa"
+            placeholder="Ex.: Casa da praia"
+            minLength={3}
+            pattern="[A-Za-zÀ-ÖØ-öø-ÿ]+(?:[ '-][A-Za-zÀ-ÖØ-öø-ÿ]+)+"
+            title="Informe um apelido com pelo menos duas palavras, como “Casa da praia”."
+            aria-describedby="nome-endereco-hint"
           />
+          <span
+            id="nome-endereco-hint"
+            className="mt-1 block text-xs font-normal text-neutral-600 dark:text-neutral-400"
+          >
+            Use pelo menos duas palavras para identificar o endereço.
+          </span>
         </label>
         <label className="block text-sm font-medium">
           Tipo
@@ -62,6 +72,7 @@ export function AddressForm({
           name="nomeDestinatario"
           defaultValue={address?.nomeDestinatario}
           autoComplete="name"
+          maxLength={100}
           required
           className={inputClass}
         />
@@ -74,6 +85,10 @@ export function AddressForm({
             defaultValue={address?.cep}
             autoComplete="postal-code"
             inputMode="numeric"
+            placeholder="12345678"
+            pattern="\\d{8}"
+            maxLength={8}
+            title="Digite os 8 números do CEP, sem traços."
             required
             className={inputClass}
           />
@@ -96,6 +111,7 @@ export function AddressForm({
           name="rua"
           defaultValue={address?.rua}
           autoComplete="address-line1"
+          maxLength={150}
           required
           className={inputClass}
         />
@@ -106,6 +122,7 @@ export function AddressForm({
           <input
             name="numero"
             defaultValue={address?.numero}
+            maxLength={10}
             required
             className={inputClass}
           />
@@ -126,6 +143,7 @@ export function AddressForm({
           <input
             name="bairro"
             defaultValue={address?.bairro}
+            maxLength={100}
             required
             className={inputClass}
           />
@@ -136,6 +154,7 @@ export function AddressForm({
             name="cidade"
             defaultValue={address?.cidade}
             autoComplete="address-level2"
+            maxLength={100}
             required
             className={inputClass}
           />
@@ -146,6 +165,7 @@ export function AddressForm({
         <input
           name="referencia"
           defaultValue={address?.referencia}
+          maxLength={255}
           className={inputClass}
         />
       </label>

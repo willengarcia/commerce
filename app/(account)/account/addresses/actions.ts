@@ -35,6 +35,8 @@ function addressFrom(formData: FormData): AddressRequestDTO {
 }
 
 function validate(address: AddressRequestDTO): string | undefined {
+  if (address.nomeEndereco.trim().split(/\s+/).filter(Boolean).length < 2)
+    return "Nome Endereço deve ter pelo menos duas palavras.";
   const required = [
     address.nomeEndereco,
     address.nomeDestinatario,
