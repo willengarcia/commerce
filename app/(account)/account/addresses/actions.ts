@@ -18,10 +18,11 @@ function value(formData: FormData, name: string): string {
 }
 
 function addressFrom(formData: FormData): AddressRequestDTO {
+  const cepDigits = value(formData, "cep").replace(/\D/g, "");
   return {
     nomeEndereco: value(formData, "nomeEndereco"),
     nomeDestinatario: value(formData, "nomeDestinatario"),
-    cep: value(formData, "cep"),
+    cep: cepDigits,
     rua: value(formData, "rua"),
     numero: value(formData, "numero"),
     cidade: value(formData, "cidade"),
@@ -50,6 +51,8 @@ function validate(address: AddressRequestDTO): string | undefined {
   ];
   if (required.some((field) => !field))
     return "Preencha os campos obrigatórios.";
+  if (!/^\d{8}$/.test(address.cep))
+    return "Digite um CEP válido com exatamente 8 números.";
 }
 
 function message(error: unknown): string {
